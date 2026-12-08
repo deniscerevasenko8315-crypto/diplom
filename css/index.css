@@ -1,0 +1,22 @@
+@import "./base/normalize.css";
+@import "./base/font.css";
+@import "./base/vars.css";
+@import "./base/global.css";
+
+/* blocks */
+@import "./blocks/header.css";
+@import "./blocks/burger.css";
+@import "./blocks/main.css";
+@import "./blocks/promo.css";
+@import "./blocks/stroks.css";
+@import "./blocks/tools.css";
+@import "./blocks/steps.css";
+@import "./blocks/bonus.css";
+@import "./blocks/offer.css";
+@import "./blocks/profit.css";
+@import "./blocks/result.css";
+@import "./blocks/exchange.css";
+@import "./blocks/iphone.css";
+@import "./blocks/faq.css";
+@import "./blocks/application.css";
+@import "./blocks/footer.css";
